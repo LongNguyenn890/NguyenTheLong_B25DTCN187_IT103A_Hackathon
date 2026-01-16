@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý thư viện</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="header-content">
+                <h1 class="logo">THƯ VIỆN SINH VIÊN</h1>
+                <div class="navigation">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="#home">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#book">Sách</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#borrow">Mượn sách</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#contact">Liên hệ</a>
+                        </li>
+                    </ul>
+                </div>
+            </>
+        </div>
+    </header>
+
+    <section class="banner-section" id = "home">
+        <div class="banner-background">
+             <img src="./resource 05/banner.jpg" alt="Banner">
+             <div class="container banner">
+                <div class="banner-content">
+                    <h2 class="banner-title">Hệ Thống Quản Lý Thư Viện</h2>
+                    <p class="banner-subtitle">
+                        Tri Thức - Kết nối - Phát triển
+                    </p>
+                </div>
+             </div>
+                
+        </div>
+    </section>
+
+    <section class="intro-section">
+        <div class="container">
+            <div class="intro-content">
+                <h2 class="intro-title">
+                    Giới thiệu thư viện
+                </h2>
+                <p class="intro-text">Thư viện sinh viên là nơi lưu trữ và cung cấp các tài liệu học tập, nghiên cứu phục vụ sinh viên và giảng viên trong nhà trường</p>
+            </div>
+        </div>
+    </section>
+
+    <secion class="book-list-section" id= "book">
+        <div class="container">
+            <div class="book-list-content">
+                <h2 class="book-list-title">Danh mục sách</h2>
+                <ul class="book-list">
+                    <li class="book">
+                        <p class="badge">NEW</p>
+                        <img src="./resource 05/first book.jpg" alt="Lập trình web">
+                        <h3 class="book-title">Lập trình Web</h3>
+                        <p class="book-text">Thể loại: CNTT</p>
+                    </li>
+                    <li class="book">
+                        <img src="./resource 05/second book.jpg" alt="Cơ sở dữ liệu">
+                        <h3 class="book-title">Cở sở dữ liệu</h3>
+                        <p class="book-text">Thể loại: CNTT</p>
+                    </li>
+                    <li class="book">
+                        <p class="badge">HOT</p>
+                        <img src="./resource 05/third book.jpg" alt="Kỹ năng học tập">
+                        <h3 class="book-title">Kỹ năng học tập</h3>
+                        <p class="book-text">Thể loại: Kỹ năng</p>
+                    </li>
+                    <li class="book">
+                        <img src="./resource 05/forth book.jpg" alt="Toán rời rạc">
+                        <h3 class="book-title">Toán rời rạc</h3>
+                        <p class="book-text">Thể loại: Toán học</p>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </secion>
+
+    <section class="table-manage-section">
+        <div class="container">
+            <div class="table-content">
+                <h2 class="table-title">Quản lý sách</h2>
+                <table class="table-manage">
+                    <thead>
+                        <tr>
+                            <th>Mã sách</th>
+                            <th>Tên sách</th>
+                            <th>Tác giả</th>
+                            <th>Tình trạng</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>S001</td>
+                            <td>Lập trình Web</td>
+                            <td>Nguyễn Văn A</td>
+                            <td>Còn</td>
+                        </tr>
+                        <tr>
+                            <td>S002</td>
+                            <td>Cơ sở dữ liệu</td>
+                            <td>Trần Thị B</td>
+                            <td>Hết</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="borrow-section" id = "borrow">
+        <div class="container">
+            <div class="borrow-content">
+                <h2 class="borrow-title">Mượn sách</h2>
+                <form>
+                    <input type="text" placeholder="Họ và tên">
+                    <input type="text" placeholder="Mã sinh viên">
+                    <input type="text" placeholder="Tên sách cần mượn">
+                    <input type="submit" value="Gửi yêu cầu">
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Thư viện Sinh viên</p>
+    </footer>
+        
+</body>
+</html>

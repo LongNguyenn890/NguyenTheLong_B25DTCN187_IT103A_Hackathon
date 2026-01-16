@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2f2f2;
+    line-height: 1.6;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #2c3e50;
+    padding: 15px 0;
+    width: 100%;
+}
+
+.logo {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.logo::before {
+    content: '📚 ';
+}
+
+.navigation {
+    width: 100%;
+}
+
+.nav-list {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.nav-item {
+    display: inline-block;
+    margin: 5px 15px;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.nav-item a:hover {
+    text-decoration: underline;
+}
+
+.banner-background {
+    position: relative;;
+}
+.banner-background img{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+
+.banner-content {
+    position: absolute;
+    background-color: rgba(86, 79, 72,0.8);
+    padding: 15px;
+    top: 50%;
+    width: 60%;
+    transform: translateY(-50%);
+}
+
+.banner-title {
+    color: #ffffff;
+    font-weight: 900;
+    margin-bottom: 6px;
+    font-size: 32px;
+}
+
+.banner-subtitle::before {
+    content: '📖';
+}
+
+.banner-subtitle {
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.intro-section {
+    margin: 20px 0;
+}
+
+.intro-content {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+.intro-title {
+    font-size: 32px;
+}
+
+.intro-title::before {
+    content: '📖';
+}
+
+.intro-text {
+    font-size: 18px;
+}
+
+.book-list-section {
+    margin: 20px 0;
+}
+
+.book-list-content {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+.book-list-title {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.book-list-title::before {
+    content: '📘 ';
+}
+
+.book img {
+    width: 150px;
+    height: 160px;
+    transition: 0.25s;
+}
+
+.book img:hover {
+    transform: scale(1.05);
+}
+
+.book-list {
+    text-align: center;
+    list-style: none;
+}
+
+.book {
+    display: inline-block;
+    position: relative;
+    width: fit-content;
+    border: 1px solid #cccccc;
+    margin: 0 15px;
+}
+
+.badge {
+    position: absolute;
+    z-index: 1;
+    top: 2px;
+    left: 5px;
+    background-color: red;
+    padding: 3px 4px;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.table-manage-section {
+    margin: 20px 0;
+}
+
+.table-content {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+.table-title {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.table-title::before {
+    content: '📝';
+}
+
+.table-manage {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+.table-manage thead th,
+.table-manage tbody td {
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+}
+
+.table-manage thead th {
+    background-color: #ecf0f1;
+}
+
+.table-manage tbody td {
+    font-size: 18px;
+}
+
+.borrow-section {
+    margin: 20px 0;
+}
+
+.borrow-content {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc; 
+}
+
+.borrow-title {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.borrow-title::before {
+    content: '📊';
+}
+
+.borrow-content form input[type="text"] {
+    display: block;
+    padding: 5px;
+    width: 100%;
+    margin-bottom: 10px;
+    outline-color: black;
+}
+
+.borrow-content form input[type="submit"] {
+    width: 100%;
+    padding: 8px;
+    font-size: 18px;
+    color: #ffffff;
+    background-color: #2c3e50;
+    border: none;
+    transition: 0.25s;
+}
+
+.borrow-content form input[type="submit"]:hover {
+    background-color: #1abc9c;
+    transform: translateY(-3px);
+}
+
+.footer {
+    background-color: #2c3e50;
+    padding: 30px;
+    font-size: 18px;
+    color: #ffffff;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
